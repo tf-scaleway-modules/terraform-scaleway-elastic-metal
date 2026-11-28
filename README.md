@@ -8,8 +8,6 @@
 [![OpenTofu | Terraform >= 1.11][terraform-badge]][terraform-url]
 [![Scaleway provider ~> 2.89][scaleway-badge]][scaleway-url]
 [![Latest release][release-badge]][release-url]
-[![Pipeline status][pipeline-badge]][pipeline-url]
-[![GitHub mirror][github-badge]][github-url]
 
 A production-ready Terraform module for creating and managing **Scaleway Elastic Metal** (bare metal) servers with support for multiple instances, flexible IPs, SSH key management, and private networks.
 
@@ -339,9 +337,5 @@ This module is provided "as is" without warranty of any kind. Always test in non
 [terraform-url]: https://opentofu.org
 [scaleway-badge]: https://img.shields.io/badge/Scaleway%20provider-~%3E%202.89-4F0599
 [scaleway-url]: https://registry.terraform.io/providers/scaleway/scaleway/latest
-[release-badge]: https://img.shields.io/gitlab/v/release/leminnov/terraform/modules/scaleway-elastic-metal?sort=semver&logo=gitlab
-[release-url]: https://gitlab.com/leminnov/terraform/modules/scaleway-elastic-metal/-/releases
-[pipeline-badge]: https://gitlab.com/leminnov/terraform/modules/scaleway-elastic-metal/badges/main/pipeline.svg
-[pipeline-url]: https://gitlab.com/leminnov/terraform/modules/scaleway-elastic-metal/-/pipelines?ref=main
-[github-badge]: https://img.shields.io/badge/GitHub-mirror-181717?logo=github
-[github-url]: https://github.com/tf-scaleway-modules/terraform-scaleway-elastic-metal
+[release-badge]: https://img.shields.io/github/v/release/tf-scaleway-modules/terraform-scaleway-elastic-metal?sort=semver&logo=github
+[release-url]: https://github.com/tf-scaleway-modules/terraform-scaleway-elastic-metal/releases
