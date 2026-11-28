@@ -27,8 +27,7 @@ context: |
   Project: OpenTofu/Terraform module that provisions Scaleway Elastic Metal
   (bare metal) servers: SSH keys, servers resolved from offer and OS names
   (with a per-server count), private network attachments, options (by name) and
-  flexible IPs. Published at gitlab.com/leminnov/terraform/modules/scaleway-elastic-metal;
-  consumers pin a git tag (?ref=vX.Y.Z). License: Apache-2.0.
+  flexible IPs. Published on GitHub (github.com/tf-scaleway-modules/terraform-scaleway-elastic-metal, GitLab is a read-only backup mirror); consumers use the Registry module tf-scaleway-modules/elastic-metal/scaleway (~> 2.0). License: Apache-2.0.
 
   Stack: HCL only. required_version >= 1.11.0. Providers pinned with ~> in
   versions.tf: scaleway/scaleway ~> 2.89. Every tool is pinned in mise.toml.

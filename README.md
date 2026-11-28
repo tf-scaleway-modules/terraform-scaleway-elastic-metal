@@ -38,7 +38,8 @@ A production-ready Terraform module for creating and managing **Scaleway Elastic
 
 ```hcl
 module "elastic_metal" {
-  source = "path/to/module"
+  source  = "tf-scaleway-modules/elastic-metal/scaleway"
+  version = "~> 2.0"
 
   zone = "fr-par-2"
 
@@ -57,7 +58,8 @@ module "elastic_metal" {
 
 ```hcl
 module "elastic_metal" {
-  source = "path/to/module"
+  source  = "tf-scaleway-modules/elastic-metal/scaleway"
+  version = "~> 2.0"
 
   project_id = "00000000-0000-0000-0000-000000000000" # omit to use the provider's default project
   zone       = "fr-par-2"                             # omit to use the provider's default zone
