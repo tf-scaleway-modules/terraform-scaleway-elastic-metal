@@ -257,14 +257,14 @@ For the upgrade apply set `reinstall_on_config_changes = false` on every server 
 ## Requirements
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.11.0 |
 | <a name="requirement_scaleway"></a> [scaleway](#requirement\_scaleway) | ~> 2.89 |
 
 ## Providers
 
 | Name | Version |
-|------|---------|
+| ---- | ------- |
 | <a name="provider_scaleway"></a> [scaleway](#provider\_scaleway) | ~> 2.89 |
 
 ## Modules
@@ -274,7 +274,7 @@ No modules.
 ## Resources
 
 | Name | Type |
-|------|------|
+| ---- | ---- |
 | [scaleway_baremetal_server.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/baremetal_server) | resource |
 | [scaleway_flexible_ip.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/flexible_ip) | resource |
 | [scaleway_iam_ssh_key.this](https://registry.terraform.io/providers/scaleway/scaleway/latest/docs/resources/iam_ssh_key) | resource |
@@ -285,7 +285,7 @@ No modules.
 ## Inputs
 
 | Name | Description | Type | Default | Required |
-|------|-------------|------|---------|:--------:|
+| ---- | ----------- | ---- | ------- | :------: |
 | <a name="input_project_id"></a> [project\_id](#input\_project\_id) | ID of the Scaleway project that owns the SSH keys, servers and flexible IPs. Null uses the provider's default project; changing it replaces the resources | `string` | `null` | no |
 | <a name="input_server_passwords"></a> [server\_passwords](#input\_server\_passwords) | Installation passwords per key of 'servers' (shared by every server expanded from that key), sent through write-only arguments so they never land in state. Provide them through TF\_VAR\_server\_passwords, a CI secret or a vault. A new value is applied only when the matching password\_version / service\_password\_version of the server changes | <pre>map(object({<br/>    password         = optional(string)<br/>    service_password = optional(string)<br/>  }))</pre> | `{}` | no |
 | <a name="input_servers"></a> [servers](#input\_servers) | Map of Elastic Metal servers to create. Use `count` to create multiple identical servers with indexed names. See Server Configuration in the README for every attribute. | <pre>map(object({<br/>    count                       = optional(number, 1)<br/>    offer                       = string<br/>    os                          = string<br/>    os_version                  = optional(string)<br/>    subscription_period         = optional(string, "hourly")<br/>    hostname                    = optional(string)<br/>    description                 = optional(string, "")<br/>    tags                        = optional(list(string), [])<br/>    ssh_key_ids                 = optional(list(string), [])<br/>    install_config_afterward    = optional(bool, false)<br/>    service_user                = optional(string)<br/>    service_password_version    = optional(number)<br/>    user                        = optional(string)<br/>    password_version            = optional(number)<br/>    reinstall_on_config_changes = optional(bool, false)<br/>    protected                   = optional(bool, false)<br/>    cloud_init                  = optional(string)<br/>    partitioning                = optional(string)<br/>    options = optional(map(object({<br/>      expires_at = optional(string)<br/>    })), {})<br/>    private_networks = optional(list(object({<br/>      id          = string<br/>      ipam_ip_ids = optional(list(string))<br/>    })), [])<br/>    flexible_ips = optional(list(object({<br/>      description = optional(string)<br/>      tags        = optional(list(string), [])<br/>      reverse     = optional(string)<br/>      is_ipv6     = optional(bool, false)<br/>    })), [])<br/>  }))</pre> | `{}` | no |
@@ -298,7 +298,7 @@ No modules.
 ## Outputs
 
 | Name | Description |
-|------|-------------|
+| ---- | ----------- |
 | <a name="output_flexible_ip_addresses"></a> [flexible\_ip\_addresses](#output\_flexible\_ip\_addresses) | Map of server names to their flexible IP addresses |
 | <a name="output_flexible_ips"></a> [flexible\_ips](#output\_flexible\_ips) | Map of all Flexible IP resources |
 | <a name="output_offers"></a> [offers](#output\_offers) | Map of server names to their resolved offer details |
